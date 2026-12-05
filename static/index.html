@@ -7,12 +7,10 @@
   </head>
   <body>
   <p>This is a simple url shortener, hopefull will get the job done</p>
-  <label for="name">Enter a URL: </label>
-
-  <input
-    type="text"
-    id="name"
-    name="name"
-    size="100" />
+  <form action="/submit/" method="get">
+  <!-- <label for="furl">First name:</label><br> -->
+  <input type="url" id="url" name="furl"><br>
+  <input type="submit" value="Submit">
+  </form> 
   </body>
 </html
