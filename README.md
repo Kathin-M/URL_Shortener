@@ -1,6 +1,6 @@
 # URL Shortener
 
-A small URL-shortening app built by hand with FastAPI and MongoDB. The code is hand-written; this README, admittedly, got a little AI assistance.
+A small URL-shortening app built by hand with FastAPI and MongoDB. The code is hand-written; this README though is entirely ai lol
 
 Enter a URL in the web form to store it and get a five-character short code. Visiting the generated short URL redirects to the original address.
 
